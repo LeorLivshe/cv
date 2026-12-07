@@ -1,0 +1,5 @@
+# Core engine + CLI need only Python 3.10+ and ffmpeg on PATH.
+# Telegram front-end:
+python-telegram-bot>=21,<23
+# Optional: automatic captions (speech-to-text). Comment out if not needed.
+faster-whisper>=1.0
